@@ -1,6 +1,6 @@
 # Decision log and version history
 
-This document records decisions actually made in the owner conversation and what the repository can currently do as of version 0.1.1. A decision marked **planned** is not an implemented feature. The local `data/` folder is excluded from Git, so private work records, uploaded assets, and generated media are not part of a repository version. Earlier planning documents are historical snapshots; use this log for the latest confirmed decisions and limits.
+This document records decisions actually made in the owner conversation and what the repository can currently do as of version 0.1.2. A decision marked **planned** is not an implemented feature. The local `data/` folder is excluded from Git, so private work records, uploaded assets, and generated media are not part of a repository version. Earlier planning documents are historical snapshots; use this log for the latest confirmed decisions and limits.
 
 ## Product and operating decisions
 
@@ -22,6 +22,7 @@ This document records decisions actually made in the owner conversation and what
 | Publishing and tracking | Eventually automate after final approval and collect platform results. | Planned. No Instagram or X connection, automatic publishing, or automatic metrics import is implemented. The calendar and outcome records are manual. |
 | Review location | Keep review and approval steps inside the local dashboard. | Confirmed by owner and implemented for current video and text review flows. |
 | Hosting | Run the app on localhost with workspace files on this computer. | Implemented. Scheduled research and video jobs run only while the local server is running. |
+| Web Analytics | Include Vercel's page-visit script for a future hosted deployment. | Script integrated in 0.1.2 and skipped on localhost. Vercel project activation and a working deployment are still required. This is not social analytics. |
 
 ## Architecture and implementation decisions
 
@@ -40,5 +41,6 @@ This document records decisions actually made in the owner conversation and what
 |---|---|---|
 | 0.1.0 | `adbebb7` | First and only historical source commit: local dashboard, research and video workers, review flows, tests, and planning documents. The earlier planning and implementation steps happened before this initial commit and cannot be reconstructed as genuine Git versions. |
 | 0.1.1 | Documentation commit after `adbebb7` | Records owner decisions, current capabilities and limits, and the real version history. Updates the package version; no application behavior changes. |
+| 0.1.2 | Analytics integration commit after 0.1.1 | Adds Vercel Web Analytics script loading on hosted domains and documents its deployment requirements. Local app behavior is unchanged. |
 
 Future updates should use a separate commit with a clear reason, verification result, and the decision that changed. Tag each released version, and publish tags in order. Do not rewrite published history to manufacture earlier versions.

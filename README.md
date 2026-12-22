@@ -33,6 +33,10 @@ The app stores data in `data/workspace.json`, images in `data/assets`, and video
 
 Publishing and platform metrics require account setup and a verified supported connection. The owner will supply Instagram and X account details later.
 
+## Vercel Web Analytics
+
+The dashboard includes Vercel's plain HTML analytics script for page visits on a hosted domain. It does not load on localhost. To collect data, enable **Web Analytics** in the Vercel project and redeploy it. This integration does not deploy the app or make its local data store and editing workers work on Vercel. It does not track social post performance or enquiries.
+
 ## Planning documents
 
 - [Product plan](docs/01-product-plan.md)
