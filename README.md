@@ -40,4 +40,5 @@ Publishing and platform metrics require account setup and a verified supported c
 - [Open decisions](docs/03-open-decisions.md)
 - [Research and operator workflow](docs/04-research-and-operator-workflow.md)
 - [Installed skills](docs/05-installed-skills.md)
+- [Decision log and version history](docs/08-decision-log-and-versions.md)
 
